@@ -1,4 +1,3 @@
-
 const calculateBtn = document.getElementById('calculate-btn');
 const calculateAgainBtn = document.getElementById('calculate-again-btn');
 const loveCalculator = document.querySelector(".love-calculator");
